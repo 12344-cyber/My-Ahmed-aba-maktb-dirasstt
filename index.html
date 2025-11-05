@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتب الدراسات - نموذج</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #004080;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            background-color: #0066cc;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            color: #004080;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .service {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1 1 calc(33% - 20px);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+            }
+            .service {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>مكتب الدراسات - نموذج</h1>
+        <p>نقدم أفضل الخدمات الاستشارية والدراسات البحثية</p>
+    </header>
+
+    <nav>
+        <a href="#services">خدماتنا</a>
+        <a href="#about">عن المكتب</a>
+        <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <div class="container">
+        <section id="about">
+            <h2>عن المكتب</h2>
+            <p>مكتب الدراسات يقدم خدمات بحثية واستشارية عالية الجودة في مجالات متعددة. هدفنا تقديم أفضل الحلول للعملاء وتحليل البيانات بدقة واحترافية.</p>
+        </section>
+
+        <section id="services">
+            <h2>خدماتنا</h2>
+            <div class="services">
+                <div class="service">
+                    <h3>دراسة السوق</h3>
+                    <p>تحليل شامل للسوق وتقديم تقارير دقيقة لاتخاذ قرارات استراتيجية.</p>
+                </div>
+                <div class="service">
+                    <h3>البحوث الاقتصادية</h3>
+                    <p>إعداد بحوث اقتصادية مفصلة لدعم المشاريع والاستثمارات.</p>
+                </div>
+                <div class="service">
+                    <h3>الاستشارات الإدارية</h3>
+                    <p>تقديم حلول إدارية فعالة لتحسين أداء المؤسسات والشركات.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>تواصل معنا</h2>
+            <p>البريد الإلكتروني: info@example.com</p>
+            <p>رقم الهاتف: 000-000-0000</p>
+            <p>العنوان: العاصمة، موريتانيا</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 مكتب الدراسات - جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
